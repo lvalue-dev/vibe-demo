@@ -18,7 +18,12 @@ cors:
 
 stock:
   collector:
-    enabled: false   # 로컬에서는 자동 수집 끔 (Yahoo API 호출 최소화)
+    enabled: false   # 로컬에서는 자동 수집 끔 (KIS API 호출 최소화)
+
+kis:
+  app-key: ${KIS_APP_KEY:}
+  app-secret: ${KIS_APP_SECRET:}
+  mode: paper
 
 logging:
   level:
